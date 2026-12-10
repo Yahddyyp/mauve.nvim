@@ -48,8 +48,8 @@ vim.cmd("colorscheme mauve")
 
 This will apply the colorscheme every time you start Neovim.
 
-### Transparency
-Use the [transparent.nvim](https://github.com/xiyaowong/transparent.nvim) plugin to make it properly work with transparency.
+>[!TIP]
+> Looks best with [transparent.nvim](https://github.com/xiyaowong/transparent.nvim).
 
 ## Supported Plugins
 
@@ -67,7 +67,7 @@ Use the [transparent.nvim](https://github.com/xiyaowong/transparent.nvim) plugin
 
 ## Lualine
 
-Add this to your lualine config as i cant figure out how to get lualine to switch automatically. 
+Add this to your lualine config as I could not figure out how to get lualine to switch automatically. 
 
 ```lua
 require('lualine').setup {
