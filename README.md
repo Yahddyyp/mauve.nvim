@@ -49,7 +49,7 @@ vim.cmd("colorscheme mauve")
 This will apply the colorscheme every time you start Neovim.
 
 >[!TIP]
-> Looks best with [transparent.nvim](https://github.com/xiyaowong/transparent.nvim).
+> Works best with [transparent.nvim](https://github.com/xiyaowong/transparent.nvim).
 
 ## Supported Plugins
 
