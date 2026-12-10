@@ -29,6 +29,7 @@ local function apply()
 		CursorLineNr = { fg = c.mauve, bold = true },
 		StatusLine = { fg = c.fg, bg = c.bg, bold = true },
 		Visual = { bg = c.surface1, bold = true },
+		CursorLine = { bg = "NONE" },
 		-- Search
 		Terminal = { fg = c.fg },
 		Search = { fg = c.bg, bg = c.flamingo },
